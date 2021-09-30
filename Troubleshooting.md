@@ -1,3 +1,9 @@
+## Where to download `log4net.dll`
+
+As of October 2021, the download link at [apache's official page](https://logging.apache.org/log4net/download_log4net.cg) cannot be accessed. However, you can download the dll file at the [following link](https://github.com/apache/logging-log4net/releases):
+1. Download `apache-log4net-binaries-2.0.12.zip`
+2. Once this zip file has been downloaded and unzipped, “log4net.dll” can be found in `…\apache-log4net-binaries-2.0.12.zip\net20`
+
 ## The `Capture` component cannot export data and/or snapshots
 
 This problem can be fixed by doing the following two simple steps:
